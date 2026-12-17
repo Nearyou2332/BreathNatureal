@@ -1,5 +1,7 @@
 # Planto.
 
+[Открыть сайт на GitHub Pages](https://nearyou2332.github.io/BreathNatureal/)
+
 Адаптивная витрина комнатных растений по [второму фрейму Figma](https://www.figma.com/design/LH1ENj7u2Obq5VcGd7nQGy/?node-id=22-2). В макете есть десктопный экран 1728 × 7558 px. На узких экранах навигация переходит в меню, а каталог перестраивается с трёх колонок на две и одну.
 
 ## Запуск
@@ -18,7 +20,7 @@ npm run build
 npm run preview
 ```
 
-Для статического хостинга опубликуйте содержимое `dist/`. Сборка использует относительные пути. Открывайте сайт через HTTP.
+При каждом push в `main` [GitHub Actions](https://github.com/Nearyou2332/BreathNatureal/actions/workflows/pages.yml) собирает проект и публикует содержимое `dist/` на GitHub Pages. Сборка использует относительные пути, поэтому сайт работает в подкаталоге `/BreathNatureal/`.
 
 ## Устройство проекта
 
