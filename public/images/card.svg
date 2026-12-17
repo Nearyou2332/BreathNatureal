@@ -1,0 +1,18 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="512" height="627.268" viewBox="0 0 512 627.268" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<foreignObject x="-17.1" y="-17.1" width="546.2" height="661.468"><div xmlns="http://www.w3.org/1999/xhtml" style="backdrop-filter:blur(8.55px);clip-path:url(#bgblur_0_0_27_clip_path);height:100%;width:100%"></div></foreignObject><g id="Rectangle 14" data-figma-bg-blur-radius="17.1">
+<use xlink:href="#stroke0_0_27" fill="white" fill-opacity="0.05"/>
+<mask id="stroke1_0_27" fill="white">
+<use xlink:href="#stroke0_0_27"/>
+</mask>
+<path d="M256 15.2677C209.254 15.2677 150.778 8.37921 101.519 0.994316C48.8972 -6.89463 0 33.1382 0 86.3478V543.268C0 589.66 37.6081 627.268 84 627.268H428C474.392 627.268 512 589.66 512 543.268V86.3478C512 33.1382 463.103 -6.89463 410.481 0.994316C361.222 8.37921 302.746 15.2677 256 15.2677Z" stroke-width="4" stroke="url(#paint0_linear_0_27)" mask="url(#stroke1_0_27)"/>
+</g>
+<defs>
+<clipPath id="bgblur_0_0_27_clip_path" transform="translate(17.1 17.1)"><path d="M410.63 1.98347C462.679 -5.81957 511 33.7823 511 86.3477V543.268C511 589.107 473.84 626.268 428 626.268H84C38.1604 626.268 1 589.107 1 543.268V86.3477L1.00879 85.1182C1.75516 33.1665 49.7272 -5.75861 101.37 1.98347C150.641 9.37003 209.177 16.2677 256 16.2677C302.823 16.2677 361.359 9.37003 410.63 1.98347Z"/>
+</clipPath><linearGradient id="paint0_linear_0_27" x1="27" y1="24.7676" x2="485" y2="605.768" gradientUnits="userSpaceOnUse">
+<stop stop-color="white" stop-opacity="0.4"/>
+<stop offset="0.46" stop-color="white" stop-opacity="0"/>
+<stop offset="1" stop-color="white" stop-opacity="0.4"/>
+</linearGradient>
+<path id="stroke0_0_27" d="M0 86.3478C0 33.1382 48.8972 -6.89463 101.519 0.994316C150.778 8.37921 209.254 15.2677 256 15.2677C302.746 15.2677 361.222 8.37921 410.481 0.994316C463.103 -6.89463 512 33.1382 512 86.3478V543.268C512 589.66 474.392 627.268 428 627.268H84C37.6081 627.268 0 589.66 0 543.268V86.3478Z"/>
+</defs>
+</svg>
